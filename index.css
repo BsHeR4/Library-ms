@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+header {
+    text-align: center;
+    margin: 20px 0;
+    color: #333;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-bottom: 30px;
+}
+
+.controls input,
+.controls select {
+    padding: 10px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 250px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 0 50px;
+}
+
+.container .book {
+    background-color: rgba(255, 255, 255, 0.893);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex-basis: 300px;
+    flex-grow: 1;
+}
+
+.container .book .title {
+    font-weight: 700;
+}
+
+.container .book .availability {
+    font-weight: bold;
+}
+
+.container .book .available {
+    color: #23993f;
+}
+
+.container .book .not-available {
+    color: #bf2e3d;
+}
+
+.container .book button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #5a00a9;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.container .book button:hover {
+    background-color: #380268;
+}
